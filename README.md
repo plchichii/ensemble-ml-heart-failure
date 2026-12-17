@@ -1,2 +1,2 @@
 # ensemble-ml-heart-failure
-Ensemble machine learning approach for early detection of cardiovascular disease.
+Machine Learning Ensemble Framework to Assist Early Diagnosis of Heart Failure.
